@@ -1,0 +1,2 @@
+# Security policy
+External content is untrusted. Discovery must be read-only, with no access to secrets. Quarantine all candidates. Sandbox execution is a separate explicitly authorized stage with network denied by default. Pin dependencies and revisions; review licenses and maintain provenance. Never publish credentials or private project data in this public repository. Report vulnerabilities privately to the maintainer.
